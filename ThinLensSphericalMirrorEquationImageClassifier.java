@@ -39,7 +39,7 @@ public class ThinLensSphericalMirrorEquationImageClassifier {
                             type, focalLength, objectDistance
                     );
 
-                    System.out.println("\n========== RESULTS ==========");
+                    System.out.println(" RESULTS ");
 
                     System.out.println("Optical System: "
                             + A.get_systemType());
@@ -71,7 +71,7 @@ public class ThinLensSphericalMirrorEquationImageClassifier {
 
                 case 3:
 
-                    System.out.println("\nOBJECT DISTANCE SIMULATION");
+                    System.out.println("OBJECT DISTANCE SIMULATION");
 
                     System.out.println("[1] Thin Lens");
                     System.out.println("[2] Spherical Mirror");
@@ -111,7 +111,7 @@ public class ThinLensSphericalMirrorEquationImageClassifier {
 
                         double[][] results = B.simulate(distances);
 
-                        System.out.println("\n========== SIMULATION TABLE ==========");
+                        System.out.println("SIMULATION TABLE");
 
                         System.out.printf("%-18s %-18s %-18s%n",
                                 "Object Distance",
